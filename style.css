@@ -1,0 +1,99 @@
+/* Základní styl */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #121212;
+  color: #fff;
+}
+
+/* Nadpis */
+header {
+  background-color: #d84e4e;
+  padding: 20px 0;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+/* Karty */
+.planet-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  width: 400px;
+  background-color: #add8e6;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card h2 {
+  margin: 15px 0;
+  color: #000;
+}
+
+/* Tabulka */
+.planet-table {
+  padding: 30px;
+}
+
+.planet-table table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #000;
+  background-color: #fff;
+}
+
+.planet-table th, .planet-table td {
+  padding: 10px;
+  text-align: center;
+}
+
+.planet-table thead {
+  background-color: #444;
+  color: #fff;
+}
+
+.planet-table tbody tr:nth-child(3n+1) {
+  background-color: #fff;
+}
+
+.planet-table tbody tr:nth-child(3n+2) {
+  background-color: #f88;
+}
+
+.planet-table tbody tr:nth-child(3n+3) {
+  background-color: #88f;
+}
+
+/* Tučný 2., 5., a 8. sloupec */
+.planet-table td:nth-child(2),
+.planet-table td:nth-child(5),
+.planet-table td:nth-child(8),
+.planet-table th:nth-child(2),
+.planet-table th:nth-child(5),
+.planet-table th:nth-child(8) {
+  font-weight: bold;
+}
+
+/* Responzivita */
+@media (max-width: 900px) {
+  .planet-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+}
